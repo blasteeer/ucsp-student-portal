@@ -15,7 +15,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
-import historicoPdf from "@/assets/matr87_2.pdf.asset.json";
+import historicoPdf from "@/assets/matr87_3.pdf.asset.json";
 
 export const HistoricoNotas = () => {
   const handleGenerarPDF = () => {
@@ -74,7 +74,7 @@ export const HistoricoNotas = () => {
           </TableHeader>
           <TableBody>
             <TableRow>
-              <TableCell className="text-xs">20261</TableCell>
+              <TableCell className="text-xs">20262</TableCell>
               <TableCell className="text-xs">1</TableCell>
               <TableCell className="text-xs">4</TableCell>
               <TableCell className="text-xs">78</TableCell>

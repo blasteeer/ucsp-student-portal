@@ -35,7 +35,7 @@ export const MainContent = () => {
               </div>
               <div>
                 <span className="text-muted-foreground">Periodo Actual:</span>
-                <p className="font-medium">2025-II</p>
+                <p className="font-medium">2026-II</p>
               </div>
             </div>
           </div>

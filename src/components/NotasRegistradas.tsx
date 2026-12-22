@@ -15,11 +15,17 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
-import notasPdf from "@/assets/notr62_2.pdf.asset.json";
+interface NotasRegistradasProps {
+  pdfUrl: string;
+  sectionTitle?: string;
+}
 
-export const NotasRegistradas = () => {
+export const NotasRegistradas = ({
+  pdfUrl,
+  sectionTitle = "Notas registradas",
+}: NotasRegistradasProps) => {
   const handleGenerarPDF = () => {
-    window.open(notasPdf.url, "_blank");
+    window.open(pdfUrl, "_blank");
   };
 
   const handleGenerarHTML = () => {
@@ -31,7 +37,7 @@ export const NotasRegistradas = () => {
       {/* Breadcrumb */}
       <div className="flex items-center gap-1 text-xs text-muted-foreground mb-4">
         <Circle className="h-2 w-2 fill-green-500 text-green-500" />
-        <span>Notas registradas</span>
+        <span>{sectionTitle}</span>
       </div>
 
       {/* Action Buttons */}
@@ -74,7 +80,7 @@ export const NotasRegistradas = () => {
           </TableHeader>
           <TableBody>
             <TableRow>
-              <TableCell className="text-xs">20261</TableCell>
+              <TableCell className="text-xs">20262</TableCell>
               <TableCell className="text-xs">1</TableCell>
               <TableCell className="text-xs">4</TableCell>
               <TableCell className="text-xs">78</TableCell>

@@ -57,8 +57,10 @@ const menuItems = [
 
 export const Sidebar = ({ onNavigate }: SidebarProps) => {
   const handleItemClick = (item: string) => {
-    if (item === "Notas registradas" || item === "Notas registradas (Subnotas)") {
+    if (item === "Notas registradas") {
       onNavigate("notas");
+    } else if (item === "Notas registradas (Subnotas)") {
+      onNavigate("subnotas");
     } else if (item === "Histórico de notas") {
       onNavigate("historico");
     } else {
